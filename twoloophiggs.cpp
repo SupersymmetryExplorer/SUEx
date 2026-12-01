@@ -5,7 +5,7 @@
 //  last modif: 05/12/2005 (J-L Kneur) 
 //%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
 #include "twoloophiggs.h"
-#include "functions.h"
+#include "qcd_running.h"
 #include <math.h>
 
 using std::complex;

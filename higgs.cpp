@@ -1,8 +1,8 @@
 #include <stdio.h>
 #include <math.h>
 #include "variables.h"
-#include "loop.h"
-#include "functions.h"
+#include "loop_integrals.h"
+#include "qcd_running.h"
 
 //
 // The following routine is for the evaluation of the Higgs boson mass

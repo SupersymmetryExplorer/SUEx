@@ -1,4 +1,4 @@
-#include "initcond.h"
+#include "boundary_conditions.h"
 #include "variables.h"
 #include <math.h>
 #include <stdio.h>

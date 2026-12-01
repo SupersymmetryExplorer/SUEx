@@ -8,4 +8,6 @@ double min1(double, double, double, double);
 int sgn(double);
 double sign(double, double);
 
+double gauss1(double (*f)(double), double a, double b, double eps);
+
 #endif

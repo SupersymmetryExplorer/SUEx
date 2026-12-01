@@ -10,8 +10,8 @@ set TARGET=susy.exe
 set OBJDIR=obj
 
 :: Source and object files
-set SOURCES=susy.c functions.cpp variables.cpp readwrite.cpp electroweak.cpp loop.cpp complex.cpp radiative.cpp initcond.cpp numericx.cpp higgs.cpp
-set OBJECTS=%OBJDIR%\susy.o %OBJDIR%\functions.o %OBJDIR%\variables.o %OBJDIR%\readwrite.o %OBJDIR%\electroweak.o %OBJDIR%\loop.o %OBJDIR%\complex.o %OBJDIR%\radiative.o %OBJDIR%\initcond.o %OBJDIR%\numericx.o %OBJDIR%\higgs.o
+set SOURCES=susy.c spectrum_solver.cpp variables.cpp boundary_conditions.cpp mssm_rge.cpp qcd_running.cpp gaugino.cpp sfermion.cpp higgs.cpp ewsb.cpp electroweak.cpp fermion_corrections.cpp observables.cpp b_to_s_gamma.cpp loop_integrals.cpp ode_solver.cpp numericx.cpp complex.cpp readwrite.cpp
+set OBJECTS=%OBJDIR%\susy.o %OBJDIR%\spectrum_solver.o %OBJDIR%\variables.o %OBJDIR%\boundary_conditions.o %OBJDIR%\mssm_rge.o %OBJDIR%\qcd_running.o %OBJDIR%\gaugino.o %OBJDIR%\sfermion.o %OBJDIR%\higgs.o %OBJDIR%\ewsb.o %OBJDIR%\electroweak.o %OBJDIR%\fermion_corrections.o %OBJDIR%\observables.o %OBJDIR%\b_to_s_gamma.o %OBJDIR%\loop_integrals.o %OBJDIR%\ode_solver.o %OBJDIR%\numericx.o %OBJDIR%\complex.o %OBJDIR%\readwrite.o
 
 if not exist "%OBJDIR%" mkdir "%OBJDIR%"
 

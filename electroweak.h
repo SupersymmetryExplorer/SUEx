@@ -1,18 +1,12 @@
-#ifndef _ELECTROWEAK_H_
-#define _ELECTROWEAK_H_
+#ifndef ELECTROWEAK_H
+#define ELECTROWEAK_H
 
-#include <stdio.h>
-#include <math.h>
-
+#include "gaugino.h"
+#include "sfermion.h"
+#include "ewsb.h"
+#include "fermion_corrections.h"
 
 void su_pixx(double, double, double, double, double *, double *, double *, double);
 void su_runningcp(double, double, double, double, double, double, double, double, double *, double *, double *);
-void su_ginocr(double, double, double, double, double *);
-void su_vloop2(double, double, double, double, double, double*, double*, double*);
-int su_stopcr(double, double, double, double, double, double*, double*, double*);
-double su_topmscr(double, double, double, double, double, double, double, double);
-void su_radcino(double, double, double, double, double, double, double, double, double, double, double, double, double*, double*, double*);
-double su_taumscr(double, double, double, double);
-void su_sqcr(double, double, double, double*);
-double su_bmsusycr(double, double, double, double, double, double, double, double, double);
+
 #endif

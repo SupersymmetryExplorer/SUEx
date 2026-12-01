@@ -7,7 +7,7 @@ DEPFLAGS = -MMD -MP
 TARGET = susy.exe
 
 # Source and object files
-SRCS = susy.c functions.cpp variables.cpp readwrite.cpp electroweak.cpp loop.cpp complex.cpp radiative.cpp initcond.cpp numericx.cpp higgs.cpp
+SRCS = susy.c spectrum_solver.cpp variables.cpp boundary_conditions.cpp mssm_rge.cpp qcd_running.cpp gaugino.cpp sfermion.cpp higgs.cpp ewsb.cpp electroweak.cpp fermion_corrections.cpp observables.cpp b_to_s_gamma.cpp loop_integrals.cpp ode_solver.cpp numericx.cpp complex.cpp readwrite.cpp
 OBJS = $(patsubst %.c,%.o,$(SRCS:.cpp=.o))
 DEPS = $(OBJS:.o=.d)
 
